@@ -1,0 +1,1398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#05070a">
+  <title>AD.DESIGNS — Visual Identity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="protect.js"></script>
+</head>
+<body>
+  <main class="hero">
+    <div class="hero-image" aria-hidden="true"></div>
+    <div class="hero-logo" aria-hidden="true"></div>
+    <canvas id="particles" aria-hidden="true"></canvas>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <button class="menu-trigger" data-modal="menu-modal" aria-label="Open menu">
+        <span class="menu-lines"><i></i><i></i></span><span>MENU</span>
+      </button>
+      <a class="wordmark" href="#" aria-label="AD Designs home">AD<span>.</span>DESIGNS</a>
+      <nav class="top-actions" aria-label="Main navigation">
+        <button class="pill-btn" data-modal="portfolio-modal">Portfolio</button>
+        <button class="pill-btn" data-modal="contact-modal">Contact</button>
+      </nav>
+    </header>
+
+    <aside class="side-tools">
+      <button class="pill-btn" data-modal="about-modal">About</button>
+      <button class="pill-btn" data-modal="services-modal">Services</button>
+      <span class="side-line"></span>
+    </aside>
+
+    <section class="hero-copy">
+      <p class="eyebrow reveal">THE POWER OF VISUAL IDENTITY</p>
+      <h1 class="reveal">DESIGN<br><span>WITHOUT LIMITS.</span></h1>
+      <p class="hero-description reveal">Visual identities that turn ideas<br class="desktop-only"> into something impossible to ignore.</p>
+      <button class="discover-btn reveal" data-modal="portfolio-modal">
+        <span>EXPLORE PROJECTS</span><b>↗</b>
+      </button>
+    </section>
+
+    <div class="hero-caption"><span>AD / CREATIVE STUDIO</span><span>EST. 2024</span></div>
+
+    <footer class="bottom-bar">
+      <div class="metric"><strong>01</strong><span>VISUAL<br>IDENTITY</span></div>
+      <div class="center-mark"><span class="mark-symbol">△</span><span>BUILT TO<br>STAND OUT</span></div>
+      <div class="statement"><strong>CREATIVE.</strong><strong>PRECISE.</strong><strong>UNFORGETTABLE.</strong></div>
+      <div class="social-links">
+        <div class="social-row">
+          <a href="https://www.instagram.com/ad.designs.dg" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a>
+          <button data-modal="contact-modal">CONTACT ↗</button>
+        </div>
+        <!-- WHATSAPP: reemplazá 549XXXXXXXXXX por tu número con código de país, sin + ni espacios (ej.: 5493515551234). El texto después de ?text= es el mensaje que aparece escrito. -->
+        <a class="whatsapp-btn" href="https://wa.me/5493512303050?text=Hi%21%20I%27d%20like%20to%20talk%20about%20a%20project." target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>CHAT ON WHATSAPP</span><b>↗</b>
+        </a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Ventanas flotantes -->
+  <section class="modal" id="menu-modal" aria-hidden="true">
+    <div class="modal-panel menu-panel">
+      <button class="modal-close" aria-label="Close">×</button>
+      <p class="modal-kicker">AD / NAVIGATION</p>
+      <h2>EXPLORE<span>.</span></h2>
+      <div class="menu-list">
+        <button data-open="about-modal"><span>01</span> ABOUT THE STUDIO <b>↗</b></button>
+        <button data-open="services-modal"><span>02</span> SERVICES <b>↗</b></button>
+        <button data-open="portfolio-modal"><span>03</span> PORTFOLIO <b>↗</b></button>
+        <button data-open="contact-modal"><span>04</span> CONTACT <b>↗</b></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="modal" id="portfolio-modal" aria-hidden="true">
+    <div class="modal-panel wide-panel">
+      <button class="modal-close" aria-label="Close">×</button>
+      <div class="modal-heading"><div><p class="modal-kicker">SELECTED WORK / 2024—2026</p><h2>PORTFOLIO<span>.</span></h2></div><p class="modal-note">A selection of identities<br>and visual concepts.</p></div>
+      <div class="portfolio-grid">
+        <a class="project-card" href="#" data-project="01" aria-label="Project 01"><img src="assets/portfolio/01/portada.jpg" alt="Project 01" loading="lazy"><span><b>01 / ZSur FC</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="02" aria-label="Project 02"><img src="assets/portfolio/02/portada.jpg" alt="Project 02" loading="lazy"><span><b>02 / Dongja United</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="03" aria-label="Project 03"><img src="assets/portfolio/03/portada.jpg" alt="Project 03" loading="lazy"><span><b>03 / Las Gaviotas</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="04" aria-label="Project 04"><img src="assets/portfolio/04/portada.jpg" alt="Project 04" loading="lazy"><span><b>04 / Saltire City</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="05" aria-label="Project 05"><img src="assets/portfolio/05/portada.jpg" alt="Project 05" loading="lazy"><span><b>05 / Bohen FC</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="06" aria-label="Project 06"><img src="assets/portfolio/06/portada.jpg" alt="Project 06" loading="lazy"><span><b>06 / -</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="07" aria-label="Project 07"><img src="assets/portfolio/07/portada.jpg" alt="Project 07" loading="lazy"><span><b>07 / -</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="08" aria-label="Project 08"><img src="assets/portfolio/08/portada.jpg" alt="Project 08" loading="lazy"><span><b>08 / -</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="09" aria-label="Project 09"><img src="assets/portfolio/09/portada.jpg" alt="Project 09" loading="lazy"><span><b>09 / -</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="10" aria-label="Project 10"><img src="assets/portfolio/10/portada.jpg" alt="Project 10" loading="lazy"><span><b>10 / -</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="11" aria-label="Project 11"><img src="assets/portfolio/11/portada.jpg" alt="Project 11" loading="lazy"><span><b>11 / -</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="12" aria-label="Project 12"><img src="assets/portfolio/12/portada.jpg" alt="Project 12" loading="lazy"><span><b>12 / -</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="13" aria-label="Project 13"><img src="assets/portfolio/13/portada.jpg" alt="Project 13" loading="lazy"><span><b>13 / -</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="14" aria-label="Project 14"><img src="assets/portfolio/14/portada.jpg" alt="Project 14" loading="lazy"><span><b>14 / -</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="15" aria-label="Project 15"><img src="assets/portfolio/15/portada.jpg" alt="Project 15" loading="lazy"><span><b>15 / -</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="16" aria-label="Project 16"><img src="assets/portfolio/16/portada.jpg" alt="Project 16" loading="lazy"><span><b>16 / -</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="17" aria-label="Project 17"><img src="assets/portfolio/17/portada.jpg" alt="Project 17" loading="lazy"><span><b>17 / -</b><small>Logo</small></span></a>
+        <a class="project-card" href="#" data-project="18" aria-label="Project 18"><img src="assets/portfolio/18/portada.jpg" alt="Project 18" loading="lazy"><span><b>18 / -</b><small>Logoz</small></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="modal" id="about-modal" aria-hidden="true">
+    <div class="modal-panel text-panel">
+      <button class="modal-close" aria-label="Close">×</button>
+      <p class="modal-kicker">01 / ABOUT</p><h2>IDEAS MADE<br> <span>VISIBLE.</span></h2>
+      <p>AD.DESIGNS is a creative studio focused on building visual identities with character. Every project seeks a balance between concept, personality and clarity.</p>
+    </div>
+  </section>
+
+  <section class="modal" id="services-modal" aria-hidden="true">
+    <div class="modal-panel text-panel">
+      <button class="modal-close" aria-label="Close">×</button>
+      <p class="modal-kicker">02 / WHAT WE DO</p><h2>OUR<br><span>SERVICES.</span></h2>
+      <ul class="service-list"><li>Brand & visual identity <b>01</b></li><li>Football crest redesign <b>02</b></li><li>Social media design <b>03</b></li><li>Custom graphic design <b>04</b></li></ul>
+    </div>
+  </section>
+
+  <section class="modal" id="contact-modal" aria-hidden="true">
+    <div class="modal-panel contact-panel">
+      <button class="modal-close" aria-label="Close">×</button>
+      <p class="modal-kicker">03 / LET'S TALK</p><h2>START A<br><span>PROJECT.</span></h2>
+      <p>Tell me what you have in mind. Let's talk about your next project.</p>
+      <form id="contact-form" class="contact-form">
+        <label>YOUR NAME<input name="name" type="text" placeholder="Your name" required></label>
+        <label>EMAIL ADDRESS<input name="email" type="email" placeholder="you@email.com" required></label>
+        <label>YOUR MESSAGE<textarea name="message" rows="3" placeholder="Write your message..." required></textarea></label>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="send-btn"><span>SEND MESSAGE</span> <b>↗</b></button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="form-hint">Your message goes straight to my inbox.</p>
+    </div>
+  </section>
+
+  <div class="shield" role="alert"><p>ACCESS RESTRICTED</p><span>Close the developer tools to keep browsing.</span></div>
+
+  <!-- Ventana del proyecto (se llena desde script.js) -->
+  <section class="modal modal-project" id="project-modal" aria-hidden="true" role="dialog" aria-label="Project">
+    <div class="modal-panel project-panel">
+      <button class="modal-close" aria-label="Close project">×</button>
+      <div id="project-content"></div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       PROYECTOS — contenido de cada ventana de proyecto.
+       Todo lo que está dentro de cada <template> se puede editar o borrar.
+       Para sumar un proyecto: copiá un <a class="project-card"> y un <template>
+       con el mismo número en data-project="NN" y en id="project-NN".
+       Estilos: ver "VENTANA DE PROYECTO" en styles.css.
+       ========================================================== -->
+  <!-- ==================== PROYECTO 01 — ABSTRACT ==================== -->
+  <template id="project-01">
+    <article class="pj" data-project="01" style="--pj-accent:#00E5DD">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 01 / BRAND IDENTITY</p>
+        <h2 class="pj-title">ZSur FC<span>.</span></h2>
+        <p class="pj-tagline">Visual concept</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/01/portada.jpg" alt="ABSTRACT cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>ZSur FC</dd></div>
+        <div><dt>YEAR</dt><dd>2026</dd></div>
+        <div><dt>SERVICES</dt><dd>Football Club Identity / Logo Design</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">ZSur FC is a team from Córdoba, forged in the heat of Friday-night pickup games among friends. After countless matches played simply out of habit, we decided to bring that same spirit into 7-a-side tournaments.
+
+The club’s naming process had its own "final": in a vote that also included "Galácticos 420" and "Fantasía 420," a sense of belonging won out—and so we became "Zona Sur Fútbol Club." We may have changed our match day and started playing for points, but the foundation remains the same: a group of friends all pulling in the same direction.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/01/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/01/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#1c1c1c"></div><figcaption><b>Charcoal black</b><span>#1c1c1c</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#e7c59f"></div><figcaption><b>Sand</b><span>#e7c59f</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#ffffff"></div><figcaption><b>White</b><span>#ffffff</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+<div class="pj-fonts pj-type">
+    <div class="pj-font">
+        <strong style="font-family:'SansSuperellipseUpfu1',sans-serif">Aa</strong>
+        <b>Sans Superellipse Upfu 1</b>
+        <p style="font-family:'SansSuperellipseUpfu1',sans-serif">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ<br>abcdefghijklmnñopqrstuvwxyz<br>0123456789</p>
+    </div>
+</div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/01/galeria-1.jpg" alt="ABSTRACT application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/01/galeria-2.jpg" alt="ABSTRACT application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/01/galeria-3.jpg" alt="ABSTRACT application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 02 — COLOR ==================== -->
+  <template id="project-02">
+    <article class="pj" data-project="02" style="--pj-accent:#00CCE5">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 02 / BRAND IDENTITY</p>
+        <h2 class="pj-title">Dongja United<span>.</span></h2>
+        <p class="pj-tagline">Visual concept</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/02/portada.jpg" alt="COLOR cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Dongja United</dd></div>
+        <div><dt>YEAR</dt><dd>2026</dd></div>
+        <div><dt>SERVICES</dt><dd>Football Club Identity / Logo Design</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Dongja United is a football team founded in 2023, built on the friendship and shared passion of a group of players who came together through their love of the game.
+
+What began as a team of friends has grown into something much more than football. Through countless matches, unforgettable moments, and the challenges of playing together, Dongja United has developed its own identity — one shaped by unity, commitment, and a deep sense of belonging.
+
+As the team enters a new chapter, moving forward together into adulthood, its ambition remains unchanged: to compete, to improve, and to keep the spirit of the club alive.
+
+Dongja United is more than a football team. It is a bond between friends, a shared journey, and a club built to stand together.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/02/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/02/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#202F57"></div><figcaption><b>Dark Navy Blue</b><span>#202F57</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#304B82"></div><figcaption><b>Royal Blue</b><span>#304B82</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#FFFFFF"></div><figcaption><b>White</b><span>#FFFFFF</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+<div class="pj-fonts pj-type">
+    <div class="pj-font">
+        <strong style="font-family:'SansSuperellipseUpfu1',sans-serif">Aa</strong>
+        <b>Sans Superellipse Upfu 1</b>
+        <p style="font-family:'SansSuperellipseUpfu1',sans-serif">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ<br>abcdefghijklmnñopqrstuvwxyz<br>0123456789</p>
+    </div>
+</div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/02/galeria-1.jpg" alt="COLOR application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/02/galeria-2.jpg" alt="COLOR application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/02/galeria-3.jpg" alt="COLOR application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 03 — DIGITAL ==================== -->
+  <template id="project-03">
+    <article class="pj" data-project="03" style="--pj-accent:#00ABE5">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 03 / BRAND IDENTITY</p>
+        <h2 class="pj-title">Las Gaviotas<span>.</span></h2>
+        <p class="pj-tagline">Visual Concept</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/03/portada.jpg" alt="DIGITAL cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Las Gaviotas FC</dd></div>
+        <div><dt>YEAR</dt><dd>2026</dd></div>
+        <div><dt>SERVICES</dt><dd>Football Club Identity / Logo Design</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Founded on July 11, 2024, in the state of New Jersey, USA, this club was born from the shared dream of four close friends, led by Cristian Flores, a proud native of El Salvador. Driven by passion and unity, they set out to build more than just a soccer team they created a symbol of dedication, growth, and community.
+
+While the club has not yet competed in any official leagues or won any tournaments, its journey is just beginning. Soon, it will step onto the field in amateur competitions, with faith in God and confidence in its mission to rise and achieve greatness.
+
+What truly defines this team is not its record, but the relentless effort and heart shown by its players. Each training session is fueled by determination, as they work together to build a stronger future and leave a lasting legacy.
+
+Rooted in hard work, humility, and belief, this club is more than a team. It's a family ready to make its mark, on and off the pitch.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/03/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/03/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#191919"></div><figcaption><b>Charcoal Black</b><span>#191919</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#FEBCD5"></div><figcaption><b>Pastel Pink</b><span>#FEBCD5</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#FFFFFF"></div><figcaption><b>White</b><span>#FFFFFF</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+<div class="pj-fonts pj-type">
+    <div class="pj-font">
+        <strong style="font-family:'Noir',sans-serif">Aa</strong>
+        <b>Noir</b>
+        <p style="font-family:'Noir',sans-serif">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ<br>abcdefghijklmnñopqrstuvwxyz<br>0123456789</p>
+    </div>
+</div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/03/galeria-1.jpg" alt="DIGITAL application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/03/galeria-2.jpg" alt="DIGITAL application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/03/galeria-3.jpg" alt="DIGITAL application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 04 — ATMOSPHERE ==================== -->
+  <template id="project-04">
+    <article class="pj" data-project="04" style="--pj-accent:#008AE5">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 04 / BRAND IDENTITY</p>
+        <h2 class="pj-title">Saltire City<span>.</span></h2>
+        <p class="pj-tagline">Visual concept</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/04/portada.jpg" alt="ATMOSPHERE cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Saltire City</dd></div>
+        <div><dt>YEAR</dt><dd>2024</dd></div>
+        <div><dt>SERVICES</dt><dd>Football Club Identity / Logo Design</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Founded in january 2025, saltire city fc emerges as a beacon of hope and opportunity in glasgow's east end, dedicated to nurturing talent in both male and female semi-professional football. as scotland's newest football club, we are committed to creating a vibrant and inclusive environment that fosters the growth of the beautiful game at all levels. our vision extends beyond mere competition; we aim to build a community where players, coaches, and families come together to share their passion for football, ensuring that everyone feels valued and inspired.
+
+at saltire city fc, our primary objective is to establish the best football academy for both boys and girls, providing a clear pathway for progression into the semi-professional ranks. through a structured and comprehensive development programme, we aim to introduce early intervention coaching that caters to young talent, guiding them from grassroots football to elite-level competition. our academy will be a nurturing ground where players can hone their skills, build their confidence, and prepare for the challenges of higher-level competition.
+
+as part of our ambition, we aim to integrate fully into the pyramid system established by the scottish fa. achieving full membership through club licensing is a key milestone for us, as we seek to uphold the highest standards of governance and operational excellence. we are dedicated to obtaining all necessary accreditations, not only in football but across all aspects of our club's management. this commitment will reinforce our dedication to transparency, integrity, and community engagement, fostering trust among players, parents, and supporters.
+
+saltire city fc is not just a football club; it is a place where players of all ages can come together to pursue their ambitions. we want to create a welcoming atmosphere where young athletes can thrive, where parents feel inspired by their children's journey, and where the community feels a sense of ownership and pride in the club's achievements. our goal is to build lifelong connections through the love of football, ensuring that everyone feels they are part of something special..</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/04/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/04/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#0F0F0F"></div><figcaption><b>Deep Black</b><span>#0F0F0F</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#D3AA75"></div><figcaption><b>Sand Gold</b><span>#D3AA75</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#FFFFFF"></div><figcaption><b>White</b><span>#FFFFFF</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+<div class="pj-fonts pj-type">
+    <div class="pj-font">
+        <strong style="font-family:'BigBold',sans-serif">Aa</strong>
+        <b>Big John Pro Bold</b>
+        <p style="font-family:'BigBold',sans-serif">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ<br>abcdefghijklmnñopqrstuvwxyz<br>0123456789</p>
+    </div>
+
+    <div class="pj-font">
+        <strong style="font-family:'BigRegular',sans-serif">Aa</strong>
+        <b>Big John Pro Regular</b>
+        <p style="font-family:'BigRegular',sans-serif">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ<br>abcdefghijklmnñopqrstuvwxyz<br>0123456789</p>
+    </div>
+</div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/04/galeria-1.jpg" alt="ATMOSPHERE application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/04/galeria-2.jpg" alt="ATMOSPHERE application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/04/galeria-3.jpg" alt="ATMOSPHERE application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 05 — OBJECT ==================== -->
+  <template id="project-05">
+    <article class="pj" data-project="05" style="--pj-accent:#0069E5">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 05 / BRAND IDENTITY</p>
+        <h2 class="pj-title">Bohen FC<span>.</span></h2>
+        <p class="pj-tagline">Visual concept</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/05/portada.jpg" alt="OBJECT cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Bohen FC</dd></div>
+        <div><dt>YEAR</dt><dd>2024</dd></div>
+        <div><dt>SERVICES</dt><dd>Football Club Identity / Logo Design</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Bohen fc is an ambitious sports project led by Oswaldo Henriquez. Professional footballer with more than 16 years of professional career at national and international level between colombia, brazil, mexico, israel, among others. Oswaldo Henriquez’s experience during his years of career allowed him to see the challenges of young people in sports and their difficulty in achieving success. From there, the bohen fc club was born from the need to train integral young players through education in connection with sports.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/05/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/05/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#8A2C25"></div><figcaption><b>Maroon</b><span>#8A2C25</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#AD7A3A"></div><figcaption><b>Golden Brown</b><span>#AD7A3A</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#FFFFFF"></div><figcaption><b>White</b><span>#FFFFFF</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+<div class="pj-fonts pj-type">
+    <div class="pj-font">
+        <strong style="font-family:'Noir',sans-serif">Aa</strong>
+        <b>Noir</b>
+        <p style="font-family:'Noir',sans-serif">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ<br>abcdefghijklmnñopqrstuvwxyz<br>0123456789</p>
+    </div>
+
+    <div class="pj-font">
+        <strong style="font-family:'Azonix',sans-serif">Aa</strong>
+        <b>Azonix</b>
+        <p style="font-family:'Azonix',sans-serif">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ<br>abcdefghijklmnñopqrstuvwxyz<br>0123456789</p>
+    </div>
+</div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/05/galeria-1.jpg" alt="OBJECT application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/05/galeria-2.jpg" alt="OBJECT application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/05/galeria-3.jpg" alt="OBJECT application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 06 — NIGHT ==================== -->
+  <template id="project-06">
+    <article class="pj" data-project="06" style="--pj-accent:#00E5BC">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 06 / BRAND IDENTITY</p>
+        <h2 class="pj-title">NIGHT<span>.</span></h2>
+        <p class="pj-tagline">Creative study</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/06/portada.jpg" alt="NIGHT cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Concept project</dd></div>
+        <div><dt>YEAR</dt><dd>2025</dd></div>
+        <div><dt>SERVICES</dt><dd>Creative study, Brand identity</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Visual identity developed from concept to application: a brand with its own character, consistent across every touchpoint and built to stand out.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/06/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/06/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#05070A"></div><figcaption><b>Midnight</b><span>#05070A</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#00E5BC"></div><figcaption><b>Signature</b><span>#00E5BC</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+        <div class="pj-fonts pj-type">
+            <div class="pj-font"><strong style="font-family:'Barlow Condensed',sans-serif">Aa</strong><b>Barlow Condensed</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+            <div class="pj-font"><strong style="font-family:'DM Sans',sans-serif">Aa</strong><b>DM Sans</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+        </div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/06/galeria-1.jpg" alt="NIGHT application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/06/galeria-2.jpg" alt="NIGHT application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/06/galeria-3.jpg" alt="NIGHT application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 07 — MOTION ==================== -->
+  <template id="project-07">
+    <article class="pj" data-project="07" style="--pj-accent:#00E5DD">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 07 / BRAND IDENTITY</p>
+        <h2 class="pj-title">MOTION<span>.</span></h2>
+        <p class="pj-tagline">Art direction</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/07/portada.jpg" alt="MOTION cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Concept project</dd></div>
+        <div><dt>YEAR</dt><dd>2025</dd></div>
+        <div><dt>SERVICES</dt><dd>Art direction, Brand identity</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Visual identity developed from concept to application: a brand with its own character, consistent across every touchpoint and built to stand out.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/07/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/07/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#05070A"></div><figcaption><b>Midnight</b><span>#05070A</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#10514F"></div><figcaption><b>Deep Tone</b><span>#10514F</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#00E5DD"></div><figcaption><b>Signature</b><span>#00E5DD</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#F4F5F6"></div><figcaption><b>Ice</b><span>#F4F5F6</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+        <div class="pj-fonts pj-type">
+            <div class="pj-font"><strong style="font-family:'Barlow Condensed',sans-serif">Aa</strong><b>Barlow Condensed</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+            <div class="pj-font"><strong style="font-family:'DM Sans',sans-serif">Aa</strong><b>DM Sans</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+        </div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/07/galeria-1.jpg" alt="MOTION application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/07/galeria-2.jpg" alt="MOTION application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/07/galeria-3.jpg" alt="MOTION application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 08 — FORM ==================== -->
+  <template id="project-08">
+    <article class="pj" data-project="08" style="--pj-accent:#00CCE5">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 08 / BRAND IDENTITY</p>
+        <h2 class="pj-title">FORM<span>.</span></h2>
+        <p class="pj-tagline">Graphic concept</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/08/portada.jpg" alt="FORM cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Concept project</dd></div>
+        <div><dt>YEAR</dt><dd>2025</dd></div>
+        <div><dt>SERVICES</dt><dd>Graphic concept, Brand identity</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Visual identity developed from concept to application: a brand with its own character, consistent across every touchpoint and built to stand out.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/08/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/08/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#05070A"></div><figcaption><b>Midnight</b><span>#05070A</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#00CCE5"></div><figcaption><b>Signature</b><span>#00CCE5</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#F4F5F6"></div><figcaption><b>Ice</b><span>#F4F5F6</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+        <div class="pj-fonts pj-type">
+            <div class="pj-font"><strong style="font-family:'Barlow Condensed',sans-serif">Aa</strong><b>Barlow Condensed</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+            <div class="pj-font"><strong style="font-family:'DM Sans',sans-serif">Aa</strong><b>DM Sans</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+        </div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/08/galeria-1.jpg" alt="FORM application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/08/galeria-2.jpg" alt="FORM application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/08/galeria-3.jpg" alt="FORM application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 09 — STUDIO ==================== -->
+  <template id="project-09">
+    <article class="pj" data-project="09" style="--pj-accent:#00ABE5">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 09 / BRAND IDENTITY</p>
+        <h2 class="pj-title">STUDIO<span>.</span></h2>
+        <p class="pj-tagline">Brand environment</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/09/portada.jpg" alt="STUDIO cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Concept project</dd></div>
+        <div><dt>YEAR</dt><dd>2025</dd></div>
+        <div><dt>SERVICES</dt><dd>Brand environment, Brand identity</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Visual identity developed from concept to application: a brand with its own character, consistent across every touchpoint and built to stand out.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/09/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/09/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#05070A"></div><figcaption><b>Midnight</b><span>#05070A</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#00ABE5"></div><figcaption><b>Signature</b><span>#00ABE5</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+        <div class="pj-fonts pj-type">
+            <div class="pj-font"><strong style="font-family:'Barlow Condensed',sans-serif">Aa</strong><b>Barlow Condensed</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+            <div class="pj-font"><strong style="font-family:'DM Sans',sans-serif">Aa</strong><b>DM Sans</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+        </div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/09/galeria-1.jpg" alt="STUDIO application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/09/galeria-2.jpg" alt="STUDIO application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/09/galeria-3.jpg" alt="STUDIO application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 10 — COSMOS ==================== -->
+  <template id="project-10">
+    <article class="pj" data-project="10" style="--pj-accent:#008AE5">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 10 / BRAND IDENTITY</p>
+        <h2 class="pj-title">COSMOS<span>.</span></h2>
+        <p class="pj-tagline">Visual identity</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/10/portada.jpg" alt="COSMOS cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Concept project</dd></div>
+        <div><dt>YEAR</dt><dd>2025</dd></div>
+        <div><dt>SERVICES</dt><dd>Visual identity, Brand identity</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Visual identity developed from concept to application: a brand with its own character, consistent across every touchpoint and built to stand out.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/10/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/10/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#05070A"></div><figcaption><b>Midnight</b><span>#05070A</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#103751"></div><figcaption><b>Deep Tone</b><span>#103751</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#008AE5"></div><figcaption><b>Signature</b><span>#008AE5</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#F4F5F6"></div><figcaption><b>Ice</b><span>#F4F5F6</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+        <div class="pj-fonts pj-type">
+            <div class="pj-font"><strong style="font-family:'Barlow Condensed',sans-serif">Aa</strong><b>Barlow Condensed</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+            <div class="pj-font"><strong style="font-family:'DM Sans',sans-serif">Aa</strong><b>DM Sans</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+        </div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/10/galeria-1.jpg" alt="COSMOS application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/10/galeria-2.jpg" alt="COSMOS application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/10/galeria-3.jpg" alt="COSMOS application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 11 — CREATIVE ==================== -->
+  <template id="project-11">
+    <article class="pj" data-project="11" style="--pj-accent:#0069E5">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 11 / BRAND IDENTITY</p>
+        <h2 class="pj-title">CREATIVE<span>.</span></h2>
+        <p class="pj-tagline">Design study</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/11/portada.jpg" alt="CREATIVE cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Concept project</dd></div>
+        <div><dt>YEAR</dt><dd>2025</dd></div>
+        <div><dt>SERVICES</dt><dd>Design study, Brand identity</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Visual identity developed from concept to application: a brand with its own character, consistent across every touchpoint and built to stand out.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/11/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/11/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#05070A"></div><figcaption><b>Midnight</b><span>#05070A</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#0069E5"></div><figcaption><b>Signature</b><span>#0069E5</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#F4F5F6"></div><figcaption><b>Ice</b><span>#F4F5F6</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+        <div class="pj-fonts pj-type">
+            <div class="pj-font"><strong style="font-family:'Barlow Condensed',sans-serif">Aa</strong><b>Barlow Condensed</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+            <div class="pj-font"><strong style="font-family:'DM Sans',sans-serif">Aa</strong><b>DM Sans</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+        </div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/11/galeria-1.jpg" alt="CREATIVE application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/11/galeria-2.jpg" alt="CREATIVE application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/11/galeria-3.jpg" alt="CREATIVE application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 12 — ARTWORK ==================== -->
+  <template id="project-12">
+    <article class="pj" data-project="12" style="--pj-accent:#00E5BC">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 12 / BRAND IDENTITY</p>
+        <h2 class="pj-title">ARTWORK<span>.</span></h2>
+        <p class="pj-tagline">Art direction</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/12/portada.jpg" alt="ARTWORK cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Concept project</dd></div>
+        <div><dt>YEAR</dt><dd>2025</dd></div>
+        <div><dt>SERVICES</dt><dd>Art direction, Brand identity</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Visual identity developed from concept to application: a brand with its own character, consistent across every touchpoint and built to stand out.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/12/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/12/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#05070A"></div><figcaption><b>Midnight</b><span>#05070A</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#00E5BC"></div><figcaption><b>Signature</b><span>#00E5BC</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+        <div class="pj-fonts pj-type">
+            <div class="pj-font"><strong style="font-family:'Barlow Condensed',sans-serif">Aa</strong><b>Barlow Condensed</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+            <div class="pj-font"><strong style="font-family:'DM Sans',sans-serif">Aa</strong><b>DM Sans</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+        </div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/12/galeria-1.jpg" alt="ARTWORK application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/12/galeria-2.jpg" alt="ARTWORK application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/12/galeria-3.jpg" alt="ARTWORK application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 13 — LANDSCAPE ==================== -->
+  <template id="project-13">
+    <article class="pj" data-project="13" style="--pj-accent:#00E5DD">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 13 / BRAND IDENTITY</p>
+        <h2 class="pj-title">LANDSCAPE<span>.</span></h2>
+        <p class="pj-tagline">Campaign concept</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/13/portada.jpg" alt="LANDSCAPE cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Concept project</dd></div>
+        <div><dt>YEAR</dt><dd>2025</dd></div>
+        <div><dt>SERVICES</dt><dd>Campaign concept, Brand identity</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Visual identity developed from concept to application: a brand with its own character, consistent across every touchpoint and built to stand out.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/13/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/13/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#05070A"></div><figcaption><b>Midnight</b><span>#05070A</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#10514F"></div><figcaption><b>Deep Tone</b><span>#10514F</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#00E5DD"></div><figcaption><b>Signature</b><span>#00E5DD</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#F4F5F6"></div><figcaption><b>Ice</b><span>#F4F5F6</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+        <div class="pj-fonts pj-type">
+            <div class="pj-font"><strong style="font-family:'Barlow Condensed',sans-serif">Aa</strong><b>Barlow Condensed</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+            <div class="pj-font"><strong style="font-family:'DM Sans',sans-serif">Aa</strong><b>DM Sans</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+        </div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/13/galeria-1.jpg" alt="LANDSCAPE application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/13/galeria-2.jpg" alt="LANDSCAPE application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/13/galeria-3.jpg" alt="LANDSCAPE application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 14 — TECHNOLOGY ==================== -->
+  <template id="project-14">
+    <article class="pj" data-project="14" style="--pj-accent:#00CCE5">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 14 / BRAND IDENTITY</p>
+        <h2 class="pj-title">TECHNOLOGY<span>.</span></h2>
+        <p class="pj-tagline">Digital concept</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/14/portada.jpg" alt="TECHNOLOGY cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Concept project</dd></div>
+        <div><dt>YEAR</dt><dd>2025</dd></div>
+        <div><dt>SERVICES</dt><dd>Digital concept, Brand identity</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Visual identity developed from concept to application: a brand with its own character, consistent across every touchpoint and built to stand out.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/14/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/14/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#05070A"></div><figcaption><b>Midnight</b><span>#05070A</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#00CCE5"></div><figcaption><b>Signature</b><span>#00CCE5</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#F4F5F6"></div><figcaption><b>Ice</b><span>#F4F5F6</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+        <div class="pj-fonts pj-type">
+            <div class="pj-font"><strong style="font-family:'Barlow Condensed',sans-serif">Aa</strong><b>Barlow Condensed</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+            <div class="pj-font"><strong style="font-family:'DM Sans',sans-serif">Aa</strong><b>DM Sans</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+        </div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/14/galeria-1.jpg" alt="TECHNOLOGY application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/14/galeria-2.jpg" alt="TECHNOLOGY application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/14/galeria-3.jpg" alt="TECHNOLOGY application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 15 — OPEN SPACE ==================== -->
+  <template id="project-15">
+    <article class="pj" data-project="15" style="--pj-accent:#00ABE5">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 15 / BRAND IDENTITY</p>
+        <h2 class="pj-title">OPEN SPACE<span>.</span></h2>
+        <p class="pj-tagline">Visual concept</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/15/portada.jpg" alt="OPEN SPACE cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Concept project</dd></div>
+        <div><dt>YEAR</dt><dd>2025</dd></div>
+        <div><dt>SERVICES</dt><dd>Visual concept, Brand identity</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Visual identity developed from concept to application: a brand with its own character, consistent across every touchpoint and built to stand out.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/15/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/15/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#05070A"></div><figcaption><b>Midnight</b><span>#05070A</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#00ABE5"></div><figcaption><b>Signature</b><span>#00ABE5</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+        <div class="pj-fonts pj-type">
+            <div class="pj-font"><strong style="font-family:'Barlow Condensed',sans-serif">Aa</strong><b>Barlow Condensed</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+            <div class="pj-font"><strong style="font-family:'DM Sans',sans-serif">Aa</strong><b>DM Sans</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+        </div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/15/galeria-1.jpg" alt="OPEN SPACE application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/15/galeria-2.jpg" alt="OPEN SPACE application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/15/galeria-3.jpg" alt="OPEN SPACE application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 16 — AFTER DARK ==================== -->
+  <template id="project-16">
+    <article class="pj" data-project="16" style="--pj-accent:#008AE5">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 16 / BRAND IDENTITY</p>
+        <h2 class="pj-title">AFTER DARK<span>.</span></h2>
+        <p class="pj-tagline">Creative study</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/16/portada.jpg" alt="AFTER DARK cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Concept project</dd></div>
+        <div><dt>YEAR</dt><dd>2025</dd></div>
+        <div><dt>SERVICES</dt><dd>Creative study, Brand identity</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Visual identity developed from concept to application: a brand with its own character, consistent across every touchpoint and built to stand out.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/16/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/16/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#05070A"></div><figcaption><b>Midnight</b><span>#05070A</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#103751"></div><figcaption><b>Deep Tone</b><span>#103751</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#008AE5"></div><figcaption><b>Signature</b><span>#008AE5</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#F4F5F6"></div><figcaption><b>Ice</b><span>#F4F5F6</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+        <div class="pj-fonts pj-type">
+            <div class="pj-font"><strong style="font-family:'Barlow Condensed',sans-serif">Aa</strong><b>Barlow Condensed</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+            <div class="pj-font"><strong style="font-family:'DM Sans',sans-serif">Aa</strong><b>DM Sans</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+        </div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/16/galeria-1.jpg" alt="AFTER DARK application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/16/galeria-2.jpg" alt="AFTER DARK application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/16/galeria-3.jpg" alt="AFTER DARK application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 17 — GRADIENT ==================== -->
+  <template id="project-17">
+    <article class="pj" data-project="17" style="--pj-accent:#0069E5">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 17 / BRAND IDENTITY</p>
+        <h2 class="pj-title">GRADIENT<span>.</span></h2>
+        <p class="pj-tagline">Graphic identity</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/17/portada.jpg" alt="GRADIENT cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Concept project</dd></div>
+        <div><dt>YEAR</dt><dd>2025</dd></div>
+        <div><dt>SERVICES</dt><dd>Graphic identity, Brand identity</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Visual identity developed from concept to application: a brand with its own character, consistent across every touchpoint and built to stand out.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/17/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/17/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#05070A"></div><figcaption><b>Midnight</b><span>#05070A</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#0069E5"></div><figcaption><b>Signature</b><span>#0069E5</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#F4F5F6"></div><figcaption><b>Ice</b><span>#F4F5F6</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+        <div class="pj-fonts pj-type">
+            <div class="pj-font"><strong style="font-family:'Barlow Condensed',sans-serif">Aa</strong><b>Barlow Condensed</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+            <div class="pj-font"><strong style="font-family:'DM Sans',sans-serif">Aa</strong><b>DM Sans</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+        </div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/17/galeria-1.jpg" alt="GRADIENT application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/17/galeria-2.jpg" alt="GRADIENT application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/17/galeria-3.jpg" alt="GRADIENT application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <!-- ==================== PROYECTO 18 — COLLECTIVE ==================== -->
+  <template id="project-18">
+    <article class="pj" data-project="18" style="--pj-accent:#00E5BC">
+      <!-- ENCABEZADO: kicker, título y subtítulo -->
+      <header class="pj-header">
+        <p class="pj-kicker">PROJECT 18 / BRAND IDENTITY</p>
+        <h2 class="pj-title">COLLECTIVE<span>.</span></h2>
+        <p class="pj-tagline">Brand direction</p>
+      </header>
+
+      <!-- PORTADA: cambiá el src -->
+      <div class="pj-cover"><img src="assets/portfolio/18/portada.jpg" alt="COLLECTIVE cover"></div>
+
+      <!-- DATOS: agregá o quitá bloques <div> -->
+      <dl class="pj-meta">
+        <div><dt>CLIENT</dt><dd>Concept project</dd></div>
+        <div><dt>YEAR</dt><dd>2025</dd></div>
+        <div><dt>SERVICES</dt><dd>Brand direction, Brand identity</dd></div>
+      </dl>
+
+      <!-- Las secciones se numeran solas (01, 02...). Podés borrar, mover o duplicar cualquiera. -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>OVERVIEW</span></h3>
+        <p class="pj-text">Visual identity developed from concept to application: a brand with its own character, consistent across every touchpoint and built to stand out.</p>
+      </section>
+
+      <!-- LOGO: versión para fondo oscuro y para fondo claro (agregá o quitá .pj-logo) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>LOGO</span></h3>
+        <div class="pj-logos">
+          <div class="pj-logo"><img src="assets/portfolio/18/logo-oscuro.png" alt="Logo on dark background"></div>
+          <div class="pj-logo light"><img src="assets/portfolio/18/logo-claro.png" alt="Logo on light background"></div>
+        </div>
+      </section>
+
+      <!-- PALETA: una <figure class="pj-color"> por color. 2, 3, 6... siempre quedan centrados -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>COLOR PALETTE</span></h3>
+        <div class="pj-colors">
+            <figure class="pj-color"><div class="pj-swatch" style="background:#05070A"></div><figcaption><b>Midnight</b><span>#05070A</span></figcaption></figure>
+            <figure class="pj-color"><div class="pj-swatch" style="background:#00E5BC"></div><figcaption><b>Signature</b><span>#00E5BC</span></figcaption></figure>
+        </div>
+      </section>
+
+      <!-- TIPOGRAFÍAS: una .pj-font por fuente (solo se ven las cargadas en el <head>) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>TYPOGRAPHY</span></h3>
+        <div class="pj-fonts pj-type">
+            <div class="pj-font"><strong style="font-family:'Barlow Condensed',sans-serif">Aa</strong><b>Barlow Condensed</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+            <div class="pj-font"><strong style="font-family:'DM Sans',sans-serif">Aa</strong><b>DM Sans</b><p>ABCDEFGHIJKLM<br>abcdefghijklm 0123456789</p></div>
+        </div>
+      </section>
+
+      <!-- APLICACIONES: una <figure> por imagen. Clases opcionales: wide (ancho completo), tall (alta) -->
+      <section class="pj-section">
+        <h3 class="pj-label"><span>APPLICATIONS</span></h3>
+        <div class="pj-gallery">
+            <figure class="wide"><img src="assets/portfolio/18/galeria-1.jpg" alt="COLLECTIVE application 1" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/18/galeria-2.jpg" alt="COLLECTIVE application 2" loading="lazy"></figure>
+            <figure><img src="assets/portfolio/18/galeria-3.jpg" alt="COLLECTIVE application 3" loading="lazy"></figure>
+        </div>
+      </section>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+AD.DESIGNS — PLANTILLA CINEMATOGRÁFICA
+
+ARCHIVOS
+- index.html: textos, botones, enlaces e imágenes del portfolio.
+- styles.css: colores, tipografías, fondo, tamaños, responsive y animaciones.
+- script.js: ventanas, proyectos, partículas y formulario.
+- protect.js: protección básica contra DevTools (poné ACTIVAR = false para editar).
+- favicon.ico y assets/*.png: icono de la pestaña con tu logo.
+- assets/portfolio/: imágenes del portfolio.
+- assets/AD.png: tu logo, usado como fondo de la portada.
+
+PERSONALIZAR
+1. Logo de fondo: reemplazá assets/AD.png (PNG con fondo transparente).
+   Partículas: sección PARTÍCULAS de script.js. Colores generales: --bg, --white, --muted,
+   --accent y --blue al principio de styles.css.
+2. Tarjetas del portfolio (la grilla): en index.html, cada <a class="project-card"> tiene su
+   texto, su <img src> y data-project="NN". Estilo por tarjeta en styles.css (--span, --ratio, --img-pos).
+3. Ventana de cada proyecto: al final de index.html hay un <template id="project-NN"> por proyecto.
+   Se edita TODO ahí: textos, imágenes (<img src>), logos, paleta, tipografías y galería.
+   - Paleta: una <figure class="pj-color"> por color; con 2, 3 o 6 colores quedan siempre centrados.
+   - Secciones: se numeran solas; podés borrar, mover o duplicar cualquiera.
+   - Galería: una <figure> por imagen (clases opcionales: wide = ancho completo, tall = alta).
+   Estilo: variables --pj-* en la sección "VENTANA DE PROYECTO" de styles.css (para todos los
+   proyectos, o por proyecto con .pj[data-project="03"] { ... } o style="--pj-accent:#fff").
+4. Imágenes: cada proyecto tiene su carpeta assets/portfolio/NN/ con portada.jpg, galeria-1.jpg...,
+   logo-oscuro.png y logo-claro.png. Reemplazá los archivos conservando el nombre,
+   o cambiá el src en el HTML (la tarjeta y la ventana usan <img> separadas).
+5. Proyecto nuevo: copiá un <a class="project-card"> y un <template>, y usá el mismo número
+   en data-project="NN" y en id="project-NN". Creá su carpeta de imágenes.
+6. Formulario de contacto (envía los mensajes a tu email):
+   a) Entrá a https://web3forms.com, escribí tu email y pedí el "Access Key" (te llega por correo).
+   b) Pegalo en script.js, en WEB3FORMS_KEY (reemplazá PASTE_YOUR_ACCESS_KEY_HERE).
+   c) Publicá la web y mandá un mensaje de prueba desde el formulario. Revisá también spam.
+7. WhatsApp: en index.html, buscá "wa.me/549XXXXXXXXXX" y reemplazalo por tu número con código
+   de país, sin + ni espacios. El texto después de ?text= es el mensaje que se escribe solo.
+8. Botones: estilo en la sección "BOTONES" de styles.css (fuente Chakra Petch en assets/fonts).
+   --br = color del marco, --fill = fondo, --bl = largo de las esquinas. Ej.: button.pill-btn { --br: #fff; }
+9. Cartel "Powered by Netlify": lo agrega Netlify (no está en tu código). Para que no tape los botones,
+   la barra inferior deja una franja libre abajo: variable --bottom-safe en :root de styles.css (80px).
+   Si usás otro hosting sin cartel (ej. GitHub Pages), poné --bottom-safe: 0px;
+10. Protección DevTools: protect.js (poné ACTIVAR = false mientras editás).
+
+USO
+Abrí index.html con Chrome, Edge o Firefox. Para publicar, subí juntos
+index.html, styles.css, script.js y la carpeta assets al mismo hosting.
+Las fuentes de Google requieren internet.
